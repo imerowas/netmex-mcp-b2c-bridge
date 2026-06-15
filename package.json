@@ -1,0 +1,27 @@
+{
+  "name": "@netmex/mcp-b2c-bridge",
+  "version": "1.0.0",
+  "description": "Claude Desktop stdio bridge for the Netmex B2C MCP remote server",
+  "main": "cli.js",
+  "bin": {
+    "netmex-mcp-b2c": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "claude-desktop",
+    "netmex",
+    "real-estate"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
