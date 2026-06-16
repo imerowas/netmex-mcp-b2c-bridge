@@ -1,6 +1,6 @@
 {
   "name": "netmex-mcp-b2c-bridge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Claude Desktop stdio bridge for the Netmex B2C MCP remote server",
   "main": "cli.js",
   "bin": {
